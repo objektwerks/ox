@@ -3,7 +3,7 @@ enablePlugins(JmhPlugin)
 name := "ox"
 organization := "objektwerks"
 version := "6.0.0"
-scalaVersion := "3.10.2-RC1"
+scalaVersion := "3.10.2-RC2"
 libraryDependencies ++= {
   val oxVersion = "1.1.2"
   Seq(
