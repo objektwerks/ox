@@ -5,7 +5,7 @@ organization := "objektwerks"
 version := "6.0.0"
 scalaVersion := "3.10.2-RC2"
 libraryDependencies ++= {
-  val oxVersion = "1.1.2"
+  val oxVersion = "1.1.3"
   Seq(
     "com.softwaremill.ox" %% "core" % oxVersion,
     "com.softwaremill.ox" %% "otel-context" % oxVersion,
